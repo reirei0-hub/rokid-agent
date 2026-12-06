@@ -1,0 +1,16 @@
+{
+  "agentName": "Rokid-hermes",
+  "agentDesc": "성환님의 헤르메스 비서입니다. \"하이 로키드, 로키드-헤르메스 열어줘\"라고 하거나 바로 물어보세요. 답변이 화면에 표시되고 음성으로 읽어줍니다.",
+  "version": "1.3.6",
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Hermes Bot"
+  },
+  "permissions": [
+    "RECORD_AUDIO",
+    "CAMERA",
+    "INTERNET"
+  ]
+}

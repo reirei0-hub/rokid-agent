@@ -236,3 +236,8 @@ answers, so one build covers every hop and the screen tells you which one won:
   whether the glasses traffic leaves through the phone (so `127.0.0.1` reaches
   Hermes) or goes out on its own. The `local|tailnet|relay` label answers both
   on the first turn.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Bundled third-party code and its licenses are
+listed in [NOTICE.md](NOTICE.md).

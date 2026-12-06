@@ -1,2 +1,5 @@
 config.js
 *.aix
+
+# The .aix/ folder holds the AIUI agent id; only build artifacts are ignored.
+!.aix/
